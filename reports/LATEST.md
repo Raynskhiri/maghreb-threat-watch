@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-11-30
+# Maghreb Threat Watch | 2026-12-02
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**1 new suspicious domain:** 🟡 **1 low**
 
 Checked 71,300 domains and URLs.
 
@@ -11,10 +11,23 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | error | 0 | 1545.3s | time budget: 12/67 keywords searched, the rest rotate in tomorrow; 12/12 queries failed (crt.sh is often overloaded) |
+| crt.sh | ok | 0 | 1132.0s | 6/67 queries failed (crt.sh is often overloaded) |
 | openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.1s | newly registered on 2026-11-29 |
-| urlhaus | ok | 1,000 | 1.5s |  |
+| whoisds | ok | 70,000 | 2.0s | newly registered on 2026-12-01 |
+| urlhaus | ok | 1,000 | 0.9s |  |
+
+## Most targeted today
+
+- STB (Societe Tunisienne de Banque): 1
+
+<details>
+<summary>🟡 Low confidence (1): weak signals worth a glance</summary>
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 37 | stbprime[.]tv | STB (Societe Tunisienne de Banque) (TN) | weak-affix match on 'stb' in 'stbprime' (+22)<br>lure words ['prime'] (+15) | whoisds |
+
+</details>
 
 ## Hunt for these in your environment
 

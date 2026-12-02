@@ -1,5 +1,5 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-11-30 | rolling 30 days | verify before blocking
+# Updated 2026-12-02 | rolling 30 days | verify before blocking
 m8147.vip
 wifak-agency.com
 ooredoo-om.com
@@ -11,5 +11,3 @@ cannabissamenbank.ch
 atbclientsupport.com
 6x8147.xyz
 biat-bonuss.sbs
-81472.my
-attijariwafabank.com.eg
