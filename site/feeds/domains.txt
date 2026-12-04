@@ -1,5 +1,5 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-03 | rolling 30 days | verify before blocking
+# Updated 2026-12-04 | rolling 30 days | verify before blocking
 bankofafricaentreprise.org
 bankofafricaentreprises.africa
 m8147.vip
