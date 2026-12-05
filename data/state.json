@@ -108,6 +108,12 @@
    "score": 42,
    "severity": "low"
   },
+  "iammyhelp.com": {
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "score": 37,
+   "severity": "low"
+  },
   "m8147.vip": {
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
@@ -117,6 +123,12 @@
   "ooredoo-om.com": {
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
+   "score": 50,
+   "severity": "medium"
+  },
+  "payment-iam.click": {
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
    "score": 50,
    "severity": "medium"
   },
