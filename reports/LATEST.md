@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-05
+# Maghreb Threat Watch | 2026-12-06
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**2 new suspicious domains:** 🟠 **1 medium**, 🟡 **1 low**
+**No new suspicious domains today.**
 
 Checked 71,300 domains and URLs.
 
@@ -11,29 +11,10 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1503.3s | time budget: 60/67 keywords searched, the rest rotate in tomorrow; 18/60 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 300 | 0.1s |  |
-| whoisds | ok | 70,000 | 2.4s | newly registered on 2026-12-04 |
-| urlhaus | ok | 1,000 | 1.4s |  |
-
-## Most targeted today
-
-- Maroc Telecom: 2
-
-## 🟠 Medium
-
-| Score | Domain | Brand | Why it was flagged | Seen in |
-|---:|---|---|---|---|
-| 50 | payment-iam[.]click | Maroc Telecom (MA) | weak match on 'iam' in 'iam' (+25)<br>lure words ['payment'] (+15)<br>abused TLD .click (+10) | whoisds |
-
-<details>
-<summary>🟡 Low confidence (1): weak signals worth a glance</summary>
-
-| Score | Domain | Brand | Why it was flagged | Seen in |
-|---:|---|---|---|---|
-| 37 | iammyhelp[.]com | Maroc Telecom (MA) | weak-affix match on 'iam' in 'iammyhelp' (+22)<br>lure words ['help'] (+15) | whoisds |
-
-</details>
+| crt.sh | ok | 0 | 1302.8s | 13/67 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 300 | 0.0s |  |
+| whoisds | ok | 70,000 | 1.9s | newly registered on 2026-12-05 |
+| urlhaus | ok | 1,000 | 1.5s |  |
 
 ## Hunt for these in your environment
 
