@@ -1,5 +1,5 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-07 | rolling 30 days | verify before blocking
+# Updated 2026-12-08 | rolling 30 days | verify before blocking
 payment-iam.click
 bankofafricaentreprise.org
 bankofafricaentreprises.africa
@@ -13,4 +13,3 @@ wifakepay.com
 cannabissamenbank.ch
 atbclientsupport.com
 6x8147.xyz
-biat-bonuss.sbs
