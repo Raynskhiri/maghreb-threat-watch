@@ -1,4 +1,5 @@
 first_seen,domain,host,brand,country,sector,severity,score,match_type,sources
+2026-12-09,bonus-cih.click,bonus-cih.click,CIH Bank,MA,bank,medium,50,weak,whoisds
 2026-12-05,payment-iam.click,payment-iam.click,Maroc Telecom,MA,telecom,medium,50,weak,whoisds
 2026-12-03,bankofafricaentreprise.org,bankofafricaentreprise.org,Bank of Africa (Maroc),MA,bank,medium,48,contains,whoisds
 2026-12-03,bankofafricaentreprises.africa,bankofafricaentreprises.africa,Bank of Africa (Maroc),MA,bank,medium,48,contains,whoisds
@@ -10,5 +11,3 @@ first_seen,domain,host,brand,country,sector,severity,score,match_type,sources
 2026-11-16,ubci.in,ubci.in,UBCI,TN,bank,medium,50,exact,whoisds
 2026-11-10,wifakepay.com,wifakepay.com,Wifak International Bank,TN,bank,medium,60,affix,whoisds
 2026-11-09,cannabissamenbank.ch,cannabissamenbank.ch,Amen Bank,TN,bank,medium,48,contains,whoisds
-2026-11-08,atbclientsupport.com,atbclientsupport.com,ATB (Arab Tunisian Bank),TN,bank,medium,47,weak-affix,whoisds
-2026-11-08,6x8147.xyz,6x8147.xyz,BIAT,TN,bank,high,73,leet,whoisds

@@ -72,6 +72,12 @@
    "score": 50,
    "severity": "medium"
   },
+  "bonus-cih.click": {
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "score": 50,
+   "severity": "medium"
+  },
   "caabank.com": {
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",

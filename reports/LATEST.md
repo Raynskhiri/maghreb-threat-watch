@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-08
+# Maghreb Threat Watch | 2026-12-09
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**1 new suspicious domain:** 🟠 **1 medium**
 
 Checked 71,300 domains and URLs.
 
@@ -11,10 +11,20 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1421.6s | 18/67 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 300 | 0.1s |  |
-| whoisds | ok | 70,000 | 2.2s | newly registered on 2026-12-07 |
-| urlhaus | ok | 1,000 | 1.5s |  |
+| crt.sh | ok | 0 | 1267.1s | 8/67 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 300 | 0.0s |  |
+| whoisds | ok | 70,000 | 2.2s | newly registered on 2026-12-08 |
+| urlhaus | ok | 1,000 | 1.7s |  |
+
+## Most targeted today
+
+- CIH Bank: 1
+
+## 🟠 Medium
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 50 | bonus-cih[.]click | CIH Bank (MA) | weak match on 'cih' in 'cih' (+25)<br>lure words ['bonus'] (+15)<br>abused TLD .click (+10) | whoisds |
 
 ## Hunt for these in your environment
 
