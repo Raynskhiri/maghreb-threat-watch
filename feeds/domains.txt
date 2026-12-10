@@ -1,5 +1,5 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-09 | rolling 30 days | verify before blocking
+# Updated 2026-12-10 | rolling 30 days | verify before blocking
 bonus-cih.click
 payment-iam.click
 bankofafricaentreprise.org
@@ -11,4 +11,3 @@ xiamenbank.com
 attijariwafabank.cn
 ubci.in
 wifakepay.com
-cannabissamenbank.ch
