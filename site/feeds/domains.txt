@@ -1,5 +1,6 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-11 | rolling 30 days | verify before blocking
+# Updated 2026-12-12 | rolling 30 days | verify before blocking
+trip--81at.ru
 bonus-cih.click
 payment-iam.click
 bankofafricaentreprise.org

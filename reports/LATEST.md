@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-11
+# Maghreb Threat Watch | 2026-12-12
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**1 new suspicious domain:** 🟠 **1 medium**
 
 Checked 71,300 domains and URLs.
 
@@ -11,10 +11,20 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1198.5s | 7/67 queries failed (crt.sh is often overloaded) |
+| crt.sh | ok | 0 | 1501.0s | time budget: 54/67 keywords searched, the rest rotate in tomorrow; 18/54 queries failed (crt.sh is often overloaded) |
 | openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.4s | newly registered on 2026-12-10 |
-| urlhaus | ok | 1,000 | 1.4s |  |
+| whoisds | ok | 70,000 | 2.0s | newly registered on 2026-12-11 |
+| urlhaus | ok | 1,000 | 1.0s |  |
+
+## Most targeted today
+
+- BIAT: 1
+
+## 🟠 Medium
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 63 | trip--81at[.]ru | BIAT (TN) | leet match on 'biat' in '81at' (+48)<br>deceptive spelling (+15) | whoisds |
 
 ## Hunt for these in your environment
 
