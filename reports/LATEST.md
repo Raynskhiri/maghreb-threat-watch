@@ -1,4 +1,4 @@
-# Maghreb Threat Watch | 2026-12-13
+# Maghreb Threat Watch | 2026-12-14
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
@@ -11,10 +11,10 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1078.4s | 14/67 queries failed (crt.sh is often overloaded) |
+| crt.sh | ok | 0 | 1093.7s | 14/67 queries failed (crt.sh is often overloaded) |
 | openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 9.8s | newly registered on 2026-12-12 |
-| urlhaus | ok | 1,000 | 1.2s |  |
+| whoisds | ok | 70,000 | 2.2s | newly registered on 2026-12-13 |
+| urlhaus | ok | 1,000 | 1.5s |  |
 
 ## Hunt for these in your environment
 
