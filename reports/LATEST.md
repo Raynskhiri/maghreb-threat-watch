@@ -11,10 +11,10 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1521.4s | time budget: 54/67 keywords searched, the rest rotate in tomorrow; 23/54 queries failed (crt.sh is often overloaded) |
+| crt.sh | ok | 0 | 1504.0s | time budget: 66/67 keywords searched, the rest rotate in tomorrow; 24/66 queries failed (crt.sh is often overloaded) |
 | openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.4s | newly registered on 2026-12-15 |
-| urlhaus | ok | 1,000 | 1.4s |  |
+| whoisds | ok | 70,000 | 3.1s | newly registered on 2026-12-15 |
+| urlhaus | ok | 1,000 | 1.6s |  |
 
 ## Hunt for these in your environment
 
