@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-16
+# Maghreb Threat Watch | 2026-12-17
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**2 new suspicious domains:** 🔴 **1 high**, 🟠 **1 medium**
 
 Checked 71,300 domains and URLs.
 
@@ -11,10 +11,27 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1504.0s | time budget: 66/67 keywords searched, the rest rotate in tomorrow; 24/66 queries failed (crt.sh is often overloaded) |
+| crt.sh | ok | 0 | 1066.8s | 12/67 queries failed (crt.sh is often overloaded) |
 | openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 3.1s | newly registered on 2026-12-15 |
-| urlhaus | ok | 1,000 | 1.6s |  |
+| whoisds | ok | 70,000 | 2.5s | newly registered on 2026-12-16 |
+| urlhaus | ok | 1,000 | 1.8s |  |
+
+## Most targeted today
+
+- La Poste Tunisienne: 1
+- BTK Bank: 1
+
+## 🔴 High
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 70 | walletedinar[.]com[.]tn | La Poste Tunisienne (TN) | affix match on 'edinar' in 'walletedinar' (+45)<br>lure words ['wallet'] (+15)<br>country hint ['tn'] (+10) | whoisds |
+
+## 🟠 Medium
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 47 | btk88login[.]lol | BTK Bank (TN) | weak-affix match on 'btk' in 'btk88login' (+22)<br>lure words ['login'] (+15)<br>abused TLD .lol (+10) | whoisds |
 
 ## Hunt for these in your environment
 

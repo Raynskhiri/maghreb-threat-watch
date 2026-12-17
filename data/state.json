@@ -78,6 +78,12 @@
    "score": 50,
    "severity": "medium"
   },
+  "btk88login.lol": {
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "score": 47,
+   "severity": "medium"
+  },
   "caabank.com": {
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
@@ -167,6 +173,12 @@
    "last_seen": "2026-11-16",
    "score": 50,
    "severity": "medium"
+  },
+  "walletedinar.com.tn": {
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "score": 70,
+   "severity": "high"
   },
   "wifak-agency.com": {
    "first_seen": "2026-11-27",
