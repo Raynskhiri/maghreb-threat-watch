@@ -1,5 +1,5 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-17 | rolling 30 days | verify before blocking
+# Updated 2026-12-18 | rolling 30 days | verify before blocking
 btk88login.lol
 walletedinar.com.tn
 trip--81at.ru
