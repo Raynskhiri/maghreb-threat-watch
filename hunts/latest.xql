@@ -1,4 +1,4 @@
-// Maghreb Threat Watch hunt | generated 2026-12-18
+// Maghreb Threat Watch hunt | generated 2026-12-19
 // 11 lookalike/phishing domains (medium and high, rolling 30 days)
 // Finds endpoints that resolved or connected to any of them, subdomains included.
 // Source: https://github.com/Raynskhiri/maghreb-threat-watch
