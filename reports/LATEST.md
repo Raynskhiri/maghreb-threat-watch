@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-21
+# Maghreb Threat Watch | 2026-12-22
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**1 new suspicious domain:** 🟠 **1 medium**
 
 Checked 71,300 domains and URLs.
 
@@ -11,10 +11,20 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1305.4s | 13/67 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 300 | 0.1s |  |
-| whoisds | ok | 70,000 | 2.3s | newly registered on 2026-12-20 |
-| urlhaus | ok | 1,000 | 1.3s |  |
+| crt.sh | ok | 0 | 1160.0s | 7/67 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 300 | 0.0s |  |
+| whoisds | ok | 70,000 | 2.3s | newly registered on 2026-12-21 |
+| urlhaus | ok | 1,000 | 1.4s |  |
+
+## Most targeted today
+
+- Bank of Africa (Maroc): 1
+
+## 🟠 Medium
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 58 | bnkofafrica-ma[.]online | Bank of Africa (Maroc) (MA) | typo match on 'bankofafrica' in 'bnkofafrica' (+38)<br>country hint ['ma'] (+10)<br>abused TLD .online (+10) | whoisds |
 
 ## Hunt for these in your environment
 
