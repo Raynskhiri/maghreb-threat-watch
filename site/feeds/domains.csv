@@ -1,4 +1,6 @@
 first_seen,domain,host,brand,country,sector,severity,score,match_type,sources
+2026-12-23,cbao-attijariwafa.com,cbao-attijariwafa.com,Attijariwafa bank,MA,bank,high,70,exact,whoisds
+2026-12-23,281a72.lol,281a72.lol,BIAT,TN,bank,high,73,leet,whoisds
 2026-12-22,bnkofafrica-ma.online,bnkofafrica-ma.online,Bank of Africa (Maroc),MA,bank,medium,58,typo,whoisds
 2026-12-17,btk88login.lol,btk88login.lol,BTK Bank,TN,bank,medium,47,weak-affix,whoisds
 2026-12-17,walletedinar.com.tn,walletedinar.com.tn,La Poste Tunisienne,TN,post,high,70,affix,whoisds

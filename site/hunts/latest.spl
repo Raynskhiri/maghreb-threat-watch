@@ -1,8 +1,8 @@
-``` Maghreb Threat Watch hunt | generated 2026-12-22 | 10 domains ```
+``` Maghreb Threat Watch hunt | generated 2026-12-23 | 12 domains ```
 ``` Needs DNS data mapped to the CIM Network_Resolution data model. ```
 | tstats summariesonly=false count min(_time) as first_seen max(_time) as last_seen
     from datamodel=Network_Resolution
-    where DNS.query IN ("bnkofafrica-ma.online", "*.bnkofafrica-ma.online", "btk88login.lol", "*.btk88login.lol", "walletedinar.com.tn", "*.walletedinar.com.tn", "trip--81at.ru", "*.trip--81at.ru", "bonus-cih.click", "*.bonus-cih.click", "payment-iam.click", "*.payment-iam.click", "bankofafricaentreprise.org", "*.bankofafricaentreprise.org", "bankofafricaentreprises.africa", "*.bankofafricaentreprises.africa", "m8147.vip", "*.m8147.vip", "wifak-agency.com", "*.wifak-agency.com")
+    where DNS.query IN ("cbao-attijariwafa.com", "*.cbao-attijariwafa.com", "281a72.lol", "*.281a72.lol", "bnkofafrica-ma.online", "*.bnkofafrica-ma.online", "btk88login.lol", "*.btk88login.lol", "walletedinar.com.tn", "*.walletedinar.com.tn", "trip--81at.ru", "*.trip--81at.ru", "bonus-cih.click", "*.bonus-cih.click", "payment-iam.click", "*.payment-iam.click", "bankofafricaentreprise.org", "*.bankofafricaentreprise.org", "bankofafricaentreprises.africa", "*.bankofafricaentreprises.africa", "m8147.vip", "*.m8147.vip", "wifak-agency.com", "*.wifak-agency.com")
     by DNS.src DNS.query
 | convert ctime(first_seen) ctime(last_seen)
 | sort - count

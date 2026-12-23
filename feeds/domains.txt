@@ -1,5 +1,7 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-22 | rolling 30 days | verify before blocking
+# Updated 2026-12-23 | rolling 30 days | verify before blocking
+cbao-attijariwafa.com
+281a72.lol
 bnkofafrica-ma.online
 btk88login.lol
 walletedinar.com.tn
