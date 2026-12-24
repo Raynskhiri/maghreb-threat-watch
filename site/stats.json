@@ -1,10 +1,10 @@
 {
- "last_run_day": "2026-12-23",
+ "last_run_day": "2026-12-24",
  "domains_checked_last_run": 71300,
- "new_last_run": 2,
+ "new_last_run": 0,
  "findings_30d": 12,
  "high_30d": 4,
- "runs": 63,
+ "runs": 64,
  "brands": 45,
  "countries": 3,
  "sources_ok": [

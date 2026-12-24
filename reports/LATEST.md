@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-23
+# Maghreb Threat Watch | 2026-12-24
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**2 new suspicious domains:** 🔴 **2 high**
+**No new suspicious domains today.**
 
 Checked 71,300 domains and URLs.
 
@@ -11,22 +11,10 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1070.0s | 14/67 queries failed (crt.sh is often overloaded) |
+| crt.sh | ok | 0 | 1266.6s | 39/67 queries failed (crt.sh is often overloaded) |
 | openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.4s | newly registered on 2026-12-22 |
-| urlhaus | ok | 1,000 | 0.9s |  |
-
-## Most targeted today
-
-- BIAT: 1
-- Attijariwafa bank: 1
-
-## 🔴 High
-
-| Score | Domain | Brand | Why it was flagged | Seen in |
-|---:|---|---|---|---|
-| 73 | 281a72[.]lol | BIAT (TN) | leet match on 'biat' in '281a72' (+48)<br>deceptive spelling (+15)<br>abused TLD .lol (+10) | whoisds |
-| 70 | cbao-attijariwafa[.]com | Attijariwafa bank (MA) | exact match on 'attijariwafa' in 'attijariwafa' (+50)<br>embeds official domain attijariwafa.com (+20) | whoisds |
+| whoisds | ok | 70,000 | 2.0s | newly registered on 2026-12-23 |
+| urlhaus | ok | 1,000 | 1.4s |  |
 
 ## Hunt for these in your environment
 
