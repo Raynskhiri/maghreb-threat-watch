@@ -1,20 +1,30 @@
-# Maghreb Threat Watch | 2026-12-24
+# Maghreb Threat Watch | 2026-12-25
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**1 new suspicious domain:** 🟠 **1 medium**
 
-Checked 71,300 domains and URLs.
+Checked 71,297 domains and URLs.
 
 ## Sources
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1266.6s | 39/67 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.0s | newly registered on 2026-12-23 |
-| urlhaus | ok | 1,000 | 1.4s |  |
+| crt.sh | ok | 0 | 1178.2s | 23/67 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 297 | 0.0s |  |
+| whoisds | ok | 70,000 | 2.2s | newly registered on 2026-12-24 |
+| urlhaus | ok | 1,000 | 0.9s |  |
+
+## Most targeted today
+
+- CPA (Credit Populaire d'Algerie): 1
+
+## 🟠 Medium
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 48 | cabank[.]xyz | CPA (Credit Populaire d'Algerie) (DZ) | typo match on 'cpabank' in 'cabank' (+38)<br>abused TLD .xyz (+10) | whoisds |
 
 ## Hunt for these in your environment
 

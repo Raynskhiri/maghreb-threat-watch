@@ -102,6 +102,12 @@
    "score": 38,
    "severity": "low"
   },
+  "cabank.xyz": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "score": 48,
+   "severity": "medium"
+  },
   "cannabissamenbank.ch": {
    "first_seen": "2026-11-09",
    "last_seen": "2026-11-09",
