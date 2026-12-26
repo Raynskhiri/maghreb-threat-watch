@@ -1,30 +1,33 @@
-# Maghreb Threat Watch | 2026-12-25
+# Maghreb Threat Watch | 2026-12-26
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**1 new suspicious domain:** 🟠 **1 medium**
+**1 new suspicious domain:** 🟡 **1 low**
 
-Checked 71,297 domains and URLs.
+Checked 71,300 domains and URLs.
 
 ## Sources
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1178.2s | 23/67 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 297 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.2s | newly registered on 2026-12-24 |
+| crt.sh | ok | 0 | 1321.1s | 25/67 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 300 | 0.0s |  |
+| whoisds | ok | 70,000 | 2.0s | newly registered on 2026-12-25 |
 | urlhaus | ok | 1,000 | 0.9s |  |
 
 ## Most targeted today
 
-- CPA (Credit Populaire d'Algerie): 1
+- STB (Societe Tunisienne de Banque): 1
 
-## 🟠 Medium
+<details>
+<summary>🟡 Low confidence (1): weak signals worth a glance</summary>
 
 | Score | Domain | Brand | Why it was flagged | Seen in |
 |---:|---|---|---|---|
-| 48 | cabank[.]xyz | CPA (Credit Populaire d'Algerie) (DZ) | typo match on 'cpabank' in 'cabank' (+38)<br>abused TLD .xyz (+10) | whoisds |
+| 37 | stbclient[.]app | STB (Societe Tunisienne de Banque) (TN) | weak-affix match on 'stb' in 'stbclient' (+22)<br>lure words ['client'] (+15) | whoisds |
+
+</details>
 
 ## Hunt for these in your environment
 
