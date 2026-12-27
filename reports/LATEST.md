@@ -1,33 +1,20 @@
-# Maghreb Threat Watch | 2026-12-26
+# Maghreb Threat Watch | 2026-12-27
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**1 new suspicious domain:** 🟡 **1 low**
+**No new suspicious domains today.**
 
-Checked 71,300 domains and URLs.
+Checked 71,273 domains and URLs.
 
 ## Sources
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1321.1s | 25/67 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 300 | 0.0s |  |
-| whoisds | ok | 70,000 | 2.0s | newly registered on 2026-12-25 |
-| urlhaus | ok | 1,000 | 0.9s |  |
-
-## Most targeted today
-
-- STB (Societe Tunisienne de Banque): 1
-
-<details>
-<summary>🟡 Low confidence (1): weak signals worth a glance</summary>
-
-| Score | Domain | Brand | Why it was flagged | Seen in |
-|---:|---|---|---|---|
-| 37 | stbclient[.]app | STB (Societe Tunisienne de Banque) (TN) | weak-affix match on 'stb' in 'stbclient' (+22)<br>lure words ['client'] (+15) | whoisds |
-
-</details>
+| crt.sh | ok | 0 | 1134.1s | 19/67 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 273 | 0.0s |  |
+| whoisds | ok | 70,000 | 3.3s | newly registered on 2026-12-26 |
+| urlhaus | ok | 1,000 | 1.7s |  |
 
 ## Hunt for these in your environment
 
