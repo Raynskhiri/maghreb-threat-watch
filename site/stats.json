@@ -1,14 +1,13 @@
 {
- "last_run_day": "2026-12-27",
- "domains_checked_last_run": 71273,
+ "last_run_day": "2026-12-28",
+ "domains_checked_last_run": 71219,
  "new_last_run": 0,
- "findings_30d": 13,
+ "findings_30d": 12,
  "high_30d": 4,
- "runs": 67,
+ "runs": 68,
  "brands": 45,
  "countries": 3,
  "sources_ok": [
-  "crt.sh",
   "openphish",
   "urlhaus",
   "whoisds"
