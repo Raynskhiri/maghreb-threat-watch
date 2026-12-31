@@ -1,5 +1,6 @@
 # Maghreb Threat Watch: suspected lookalike/phishing domains (medium and high)
-# Updated 2026-12-30 | rolling 30 days | verify before blocking
+# Updated 2026-12-31 | rolling 30 days | verify before blocking
+baridimob.cv
 cabank.xyz
 cbao-attijariwafa.com
 281a72.lol

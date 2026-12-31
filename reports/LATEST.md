@@ -1,9 +1,9 @@
-# Maghreb Threat Watch | 2026-12-30
+# Maghreb Threat Watch | 2026-12-31
 
 Lookalike and phishing domains targeting North African banks, telecoms, postal
 services and government portals. Domains are defanged: `[.]` stands for a dot.
 
-**No new suspicious domains today.**
+**1 new suspicious domain:** 🟠 **1 medium**
 
 Checked 71,300 domains and URLs.
 
@@ -11,10 +11,20 @@ Checked 71,300 domains and URLs.
 
 | Source | Status | Items | Time | Note |
 |---|---|---:|---:|---|
-| crt.sh | ok | 0 | 1503.6s | time budget: 57/67 keywords searched, the rest rotate in tomorrow; 18/57 queries failed (crt.sh is often overloaded) |
-| openphish | ok | 300 | 0.3s |  |
-| whoisds | ok | 70,000 | 2.4s | newly registered on 2026-12-29 |
+| crt.sh | ok | 0 | 1537.2s | time budget: 56/67 keywords searched, the rest rotate in tomorrow; 14/56 queries failed (crt.sh is often overloaded) |
+| openphish | ok | 300 | 0.0s |  |
+| whoisds | ok | 70,000 | 2.4s | newly registered on 2026-12-30 |
 | urlhaus | ok | 1,000 | 1.2s |  |
+
+## Most targeted today
+
+- Algerie Poste / BaridiMob: 1
+
+## 🟠 Medium
+
+| Score | Domain | Brand | Why it was flagged | Seen in |
+|---:|---|---|---|---|
+| 50 | baridimob[.]cv | Algerie Poste / BaridiMob (DZ) | exact match on 'baridimob' in 'baridimob' (+50) | whoisds |
 
 ## Hunt for these in your environment
 

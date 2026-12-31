@@ -66,6 +66,12 @@
    "score": 48,
    "severity": "medium"
   },
+  "baridimob.cv": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "score": 50,
+   "severity": "medium"
+  },
   "biat-bonuss.sbs": {
    "first_seen": "2026-11-07",
    "last_seen": "2026-11-07",
